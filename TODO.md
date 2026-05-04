@@ -1,8 +1,1 @@
-# Task: Fix image route mismatch errors
-
-## Steps:
-- [x] Step 1: Edit app/routes/constants/index.ts to fix imagePath values (resume-1.png → resume-01.png, etc.)
-- [x] Step 2: Optionally update resumePath (but /resumes/ dir empty, may not be used yet)
-- [ ] Step 3: Verify in browser - images load, no console errors
-- [ ] Step 4: Complete task
-
+# Fix Remix App Errors & Create PR\n\n## Steps:\n\n- [x] Step 1: Fix syntax error in app/routes.ts\n- [x] Step 2: Fix SSR window.puter.ai.chat() in home.tsx\n- [x] Step 3: Test dev server\n- [x] Step 4: Fix Navbar Link SSR (wrong import)\n\n## PR Steps (Homebrew/gh pending):\n1. Wait Homebrew finish, then `brew install gh`\n2. `gh auth login --web`\n3. `git checkout -b blackboxai/fix-route-ssr-navbar`\n4. `git add .`\n5. `git commit -m 'fix: route config, SSR window, Navbar Link (BLACKBOXAI)'`\n6. `git push -u origin HEAD`\n7. `gh pr create --title 'fix: route/SSR errors' --body 'Fixed routes.ts syntax, home.tsx window SSR, Navbar react-router-dom Link' --base main`\n\nAll code fixes complete.
