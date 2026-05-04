@@ -3,7 +3,7 @@ import Navbar from "./components/Navbar";
 import { resumes } from "./constants";
 import ResumeCard from "./components/ResumeCard";
 import { usePuterStore } from "~/lib/puter";
-import { useLocation, useNavigate } from "react-router";
+import { useLocation, useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 
 export function meta({}: Route.MetaArgs) {
@@ -18,7 +18,7 @@ export default function Home() {
     const navigate= useNavigate();
 
     useEffect(() =>{
-        if(!auth.isAuthenticated) navigate('/auth?next=/');
+        if(!auth.isAuthenticated) setTimeout(() => navigate('/auth?next=/'), 0);
     }, [auth.isAuthenticated])
 
 
